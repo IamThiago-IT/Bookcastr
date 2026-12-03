@@ -6,8 +6,8 @@
 
 | ID | Título | Descrição | Prioridade | Milestone | Issues | Status |
 |----|--------|-----------|------------|-----------|--------|--------|
-| **RF-01** | Listar episódios | Home exibe **Últimos lançamentos** (2 primeiros, carrossel horizontal) e **Todos episódios** (lista vertical) com capa, título, membros, data e duração. | M | Fase 1 | #1, #2 | 🔳 Pendente |
-| **RF-02** | Tocar episódio | Tocar um episódio da lista inicia playback imediato e torna-se o `currentEpisode`. Tocar outro substitui ou entra na fila conforme origem. | M | Fase 1 | #2 | 🔳 |
+| **RF-01** | Listar episódios | Home exibe **Últimos lançamentos** (2 primeiros, carrossel horizontal) e **Todos episódios** (lista vertical) com capa, título, membros, data e duração. | M | Fase 1 | #1, #2 | ✅ Fase 1 |
+| **RF-02** | Tocar episódio | Tocar um episódio da lista inicia playback imediato e torna-se o `currentEpisode`. Tocar outro substitui ou entra na fila conforme origem. | M | Fase 1 | #2 | ✅ Fase 1 (estado/store + MiniPlayer; som expo-audio na Fase 2 #3) |
 | **RF-03** | Tocar fila | `playList(lista, index)` toca a fila inteira a partir do índice escolhido (comportamento Podcastr original). | M | Fase 2 | #3 | 🔳 |
 | **RF-04** | Controles básicos | Player oferece **play/pause, próximo, anterior, seek (arrastar progresso)**. | M | Fase 2 | #3, #5 | 🔳 |
 | **RF-05** | Shuffle | Embaralha ordem da fila ao avançar (`isShuffling`). Toggle com feedback visual. | S | Fase 2 | #3, #5 | 🔳 |

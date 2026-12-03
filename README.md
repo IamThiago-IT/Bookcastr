@@ -24,7 +24,7 @@ O **Bookcastr** é a evolução mobile do Podcastr. Mantém a ideia central — 
 - [x] Teste de áudio em `App.tsx:10` com `useAudioPlayer` / `useAudioPlayerStatus`
 
 ### Roadmap
-- [ ] **Fase 1 — Navegação:** Bottom Tabs (`Início | Buscar | Biblioteca`) com React Navigation + Home (Últimos em carrossel + Todos em FlatList)
+- [x] **Fase 1 — Navegação:** Bottom Tabs (`Início | Buscar | Biblioteca`) com React Navigation + NativeStack (`EpisodeDetail`) + Home (Últimos em carrossel + Todos em FlatList) + MiniPlayer acima da TabBar
 - [ ] **Fase 2 — Player:** `MiniPlayer` docked + `FullPlayerSheet` (`@gorhom/bottom-sheet` v5, `snapPoints` 60%/95%, slider, controles shuffle/repeat, velocidade)
 - [ ] **Fase 3 — Domínio:** Página de episódio, busca, favoritos, histórico e progresso persistido (`AsyncStorage`)
 - [ ] **Fase 4 — Polimento:** Haptics, animações de artwork (40→240), lockscreen metadata, EAS Build + publicação
@@ -172,6 +172,9 @@ npx expo-doctor                  # 18/18 ✅ (após chore 8dee632 com overrides 
 
 - **v0.1.0 — Fase 0: Setup Mobile** — https://github.com/IamThiago-IT/Bookcastr/releases/tag/v0.1.0
   - Expo + expo-audio + reanimated + bottom-sheet + zustand + navegação
+- **v1.1.0 — Fase 1: Navegação & Home** — https://github.com/IamThiago-IT/Bookcastr/releases/tag/v1.1.0
+  - Bottom Tabs (Início/Buscar/Biblioteca) + NativeStack + EpisodeDetail + Home (Últimos/Todos) + MiniPlayer + `@expo/vector-icons`
+  - Boas práticas Git: branch protection, Conventional Commits, CI, templates
 
 Veja todos os releases em [Releases](https://github.com/IamThiago-IT/Bookcastr/releases).
 
@@ -179,9 +182,13 @@ Veja todos os releases em [Releases](https://github.com/IamThiago-IT/Bookcastr/r
 
 ## 🤝 Contribuindo
 
-1. Crie branch `feat/nome`
-2. `npx tsc --noEmit` deve passar
-3. Abra PR para `main`
+Veja [`CONTRIBUTING.md`](./.github/CONTRIBUTING.md). Resumo:
+
+1. `main` protegida — tudo entra por **PR**; sem force-push; CI `typecheck` verde
+2. Branches curtas `feat/`, `fix/`, `chore/`, `docs/`, `release/`…
+3. **Conventional Commits** (`feat:`, `fix:`, `docs:`, `chore:`, …)
+4. `npx tsc --noEmit` deve passar
+5. Docs vivas atualizadas + status da issue
 
 ---
 
