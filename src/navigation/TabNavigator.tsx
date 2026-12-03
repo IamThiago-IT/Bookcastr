@@ -1,4 +1,3 @@
-import { StyleSheet, View } from "react-native";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import type { BottomTabNavigationOptions } from "@react-navigation/bottom-tabs";
 import Ionicons from "@expo/vector-icons/Ionicons";
@@ -7,8 +6,6 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { HomeScreen } from "../screens/HomeScreen";
 import { SearchScreen } from "../screens/SearchScreen";
 import { LibraryScreen } from "../screens/LibraryScreen";
-import { MiniPlayer } from "../components/MiniPlayer";
-import { usePlayerStore, useCurrentEpisode } from "../store/playerStore";
 import type { TabParamList } from "./types";
 
 const Tab = createBottomTabNavigator<TabParamList>();
@@ -36,16 +33,11 @@ function tabIcon(routeName: keyof TabParamList, focused: boolean): IconName {
 /**
  * Bottom Tabs (Fase 1 #1): Início | Buscar | Biblioteca.
  * tabBar escura (#0F0F0F), Ionicons, headerShown: false.
- * MiniPlayer docked acima da TabBar (não coberto).
+ * MiniPlayer (Fase 2 #4) é renderizado globalmente no PlayerProvider, acima da TabBar.
  */
 export function TabNavigator() {
   const insets = useSafeAreaInsets();
   const tabBarHeight = TAB_BAR_HEIGHT + insets.bottom;
-
-  // MiniPlayer ligado ao playerStore (Fase 1). Som real na Fase 2 (#3).
-  const episode = useCurrentEpisode();
-  const isPlaying = usePlayerStore((s) => s.isPlaying);
-  const togglePlay = usePlayerStore((s) => s.togglePlay);
 
   const screenOptions = ({ route }: { route: { name: keyof TabParamList } }): BottomTabNavigationOptions => ({
     headerShown: false,
@@ -65,24 +57,10 @@ export function TabNavigator() {
   });
 
   return (
-    <View style={styles.container}>
-      <Tab.Navigator screenOptions={screenOptions}>
-        <Tab.Screen name="Home" component={HomeScreen} options={{ title: "Início" }} />
-        <Tab.Screen name="Search" component={SearchScreen} options={{ title: "Buscar" }} />
-        <Tab.Screen name="Library" component={LibraryScreen} options={{ title: "Biblioteca" }} />
-      </Tab.Navigator>
-
-      <MiniPlayer
-        episode={episode}
-        isPlaying={isPlaying}
-        onPlayPause={togglePlay}
-        onExpand={() => {}}
-        bottom={tabBarHeight + 12}
-      />
-    </View>
+    <Tab.Navigator screenOptions={screenOptions}>
+      <Tab.Screen name="Home" component={HomeScreen} options={{ title: "Início" }} />
+      <Tab.Screen name="Search" component={SearchScreen} options={{ title: "Buscar" }} />
+      <Tab.Screen name="Library" component={LibraryScreen} options={{ title: "Biblioteca" }} />
+    </Tab.Navigator>
   );
 }
-
-const styles = StyleSheet.create({
-  container: { flex: 1 },
-});
