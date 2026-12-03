@@ -8,12 +8,12 @@
 |----|--------|-----------|------------|-----------|--------|--------|
 | **RF-01** | Listar episódios | Home exibe **Últimos lançamentos** (2 primeiros, carrossel horizontal) e **Todos episódios** (lista vertical) com capa, título, membros, data e duração. | M | Fase 1 | #1, #2 | ✅ Fase 1 |
 | **RF-02** | Tocar episódio | Tocar um episódio da lista inicia playback imediato e torna-se o `currentEpisode`. Tocar outro substitui ou entra na fila conforme origem. | M | Fase 1 | #2 | ✅ Fase 1 (estado/store + MiniPlayer; som expo-audio na Fase 2 #3) |
-| **RF-03** | Tocar fila | `playList(lista, index)` toca a fila inteira a partir do índice escolhido (comportamento Podcastr original). | M | Fase 2 | #3 | 🔳 |
-| **RF-04** | Controles básicos | Player oferece **play/pause, próximo, anterior, seek (arrastar progresso)**. | M | Fase 2 | #3, #5 | 🔳 |
-| **RF-05** | Shuffle | Embaralha ordem da fila ao avançar (`isShuffling`). Toggle com feedback visual. | S | Fase 2 | #3, #5 | 🔳 |
-| **RF-06** | Repeat/Loop | Repete episódio atual quando ativo (`isLooping`). Se `loop` + fim da fila, volta ao início. | S | Fase 2 | #3, #5 | 🔳 |
-| **RF-07** | Mini-player | Barra fixa 64dp acima da TabBar com capa 48, título, membros, play/pause e barra fina de progresso. Tap expande. | M | Fase 2 | #4 | 🔳 |
-| **RF-08** | Full-player | BottomSheet expansível (55% → 92%) com capa grande, slider, controles centrais e metadados. Gesto pan-to-close. | M | Fase 2 | #5 | 🔳 |
+| **RF-03** | Tocar fila | `playList(lista, index)` toca a fila inteira a partir do índice escolhido (comportamento Podcastr original). | M | Fase 2 | #3 | ✅ Fase 2 |
+| **RF-04** | Controles básicos | Player oferece **play/pause, próximo, anterior, seek (arrastar progresso)**. | M | Fase 2 | #3, #5 | ✅ Fase 2 |
+| **RF-05** | Shuffle | Embaralha ordem da fila ao avançar (`isShuffling`). Toggle com feedback visual. | S | Fase 2 | #3, #5 | ✅ Fase 2 |
+| **RF-06** | Repeat/Loop | Repete episódio atual quando ativo (`isLooping`). Se `loop` + fim da fila, volta ao início. | S | Fase 2 | #3, #5 | ✅ Fase 2 |
+| **RF-07** | Mini-player | Barra fixa 64dp acima da TabBar com capa 48, título, membros, play/pause e barra fina de progresso. Tap expande. | M | Fase 2 | #4 | ✅ Fase 2 |
+| **RF-08** | Full-player | BottomSheet expansível (55% → 92%) com capa grande, slider, controles centrais e metadados. Gesto pan-to-close. | M | Fase 2 | #5 | ✅ Fase 2 |
 | **RF-09** | Ver detalhe | Tela de detalhe mostra capa grande, título, membros, data, duração, descrição HTML e ações (Tocar, Fila, Favoritar, Compartilhar). | M | Fase 3 | #6 | 🔳 |
 | **RF-10** | Buscar | Busca textual por título/membros com debounce, empty state e histórico. | S | Fase 3 | #6 | 🔳 |
 | **RF-11** | Favoritar | Favoritar/desfavoritar episódio (heart). Lista em Biblioteca. | S | Fase 3 | #6 | 🔳 |

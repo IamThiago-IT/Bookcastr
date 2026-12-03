@@ -59,4 +59,4 @@ Docs são **vivas**. Ao implementar uma issue, atualize o `Status` nas tabelas e
 
 ---
 
-*Última atualização: 2026-12-03 — Fase 1 concluída (v1.1.0): navegação Bottom Tabs + NativeStack + Home.*
+*Última atualização: 2026-12-03 — Fase 2 concluída (v1.2.0): player real Zustand↔expo-audio + MiniPlayer + FullPlayerSheet.*
