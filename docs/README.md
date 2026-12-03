@@ -59,4 +59,4 @@ Docs são **vivas**. Ao implementar uma issue, atualize o `Status` nas tabelas e
 
 ---
 
-*Última atualização: 2026-09-10 — Fase 0 concluída (v0.1.0).*
+*Última atualização: 2026-12-03 — Fase 1 concluída (v1.1.0): navegação Bottom Tabs + NativeStack + Home.*

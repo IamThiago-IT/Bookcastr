@@ -6,13 +6,15 @@ type Props = {
   isPlaying: boolean;
   onPlayPause: () => void;
   onExpand: () => void;
+  /** Distância da borda inferior (ex.: tabBar height + 12) para não ser coberta pela TabBar. */
+  bottom?: number;
 };
 
-export function MiniPlayer({ episode, isPlaying, onPlayPause, onExpand }: Props) {
+export function MiniPlayer({ episode, isPlaying, onPlayPause, onExpand, bottom = 12 }: Props) {
   if (!episode) return null;
 
   return (
-    <TouchableOpacity onPress={onExpand} activeOpacity={0.9} style={styles.container}>
+    <TouchableOpacity onPress={onExpand} activeOpacity={0.9} style={[styles.container, { bottom }]}>
       <Image source={{ uri: episode.thumbnail }} style={styles.artwork} />
       <View style={styles.textContainer}>
         <Text numberOfLines={1} style={styles.title}>
@@ -34,7 +36,6 @@ const styles = StyleSheet.create({
     position: "absolute",
     left: 12,
     right: 12,
-    bottom: 12,
     height: 64,
     backgroundColor: "#18181B",
     borderRadius: 12,
