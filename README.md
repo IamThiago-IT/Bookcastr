@@ -26,7 +26,7 @@ O **Bookcastr** é a evolução mobile do Podcastr. Mantém a ideia central — 
 ### Roadmap
 - [x] **Fase 1 — Navegação:** Bottom Tabs (`Início | Buscar | Biblioteca`) com React Navigation + NativeStack (`EpisodeDetail`) + Home (Últimos em carrossel + Todos em FlatList) + MiniPlayer acima da TabBar
 - [x] **Fase 2 — Player:** player real Zustand↔expo-audio (`PlayerProvider`/`useSetupPlayer`), `MiniPlayer` docked global + progresso, `FullPlayerSheet` (`@gorhom/bottom-sheet` v5, `snapPoints` 55%/92%, slider seek, shuffle/repeat, velocidade 1x/1.5x/2x)
-- [ ] **Fase 3 — Domínio:** Página de episódio, busca, favoritos, histórico e progresso persistido (`AsyncStorage`)
+- [x] **Fase 3 — Domínio:** Página de episódio (HTML, Tocar/Fila/Favoritar/Compartilhar), busca com debounce + histórico, favoritos (`favoritesStore` Zustand+AsyncStorage), progresso/fila persistidos + "Continuar de MM:SS?", deep link `bookcastr://episode/:id`
 - [ ] **Fase 4 — Polimento:** Haptics, animações de artwork (40→240), lockscreen metadata, EAS Build + publicação
 
 ---
@@ -178,6 +178,9 @@ npx expo-doctor                  # 18/18 ✅ (após chore 8dee632 com overrides 
 
 - **v1.2.0 — Fase 2: Player** — https://github.com/IamThiago-IT/Bookcastr/releases/tag/v1.2.0
   - Player único Zustand↔expo-audio + MiniPlayer global + FullPlayerSheet; `hasNext/hasPrevious` → selectors; `seekTo` segundos; `setPlaybackRate`
+
+- **v1.3.0 — Fase 3: Descoberta & Persistência** — https://github.com/IamThiago-IT/Bookcastr/releases/tag/v1.3.0
+  - EpisodeDetail completo + Buscar + Biblioteca/Favoritos + AsyncStorage (favoritos, histórico, fila/progresso) + deep linking
 
 Veja todos os releases em [Releases](https://github.com/IamThiago-IT/Bookcastr/releases).
 
