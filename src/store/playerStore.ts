@@ -16,6 +16,8 @@ type PlayerState = {
   setPlayingState: (state: boolean) => void;
   playNext: () => void;
   playPrevious: () => void;
+  /** Fase 3 #6 — adicionar à fila. */
+  addToQueue: (episode: Episode) => void;
   toggleLoop: () => void;
   toggleShuffle: () => void;
   setPlaybackRate: (rate: number) => void;
@@ -81,6 +83,12 @@ export const usePlayerStore = create<PlayerState>((set, get) => ({
     if (episodeList.length === 0) return;
     if (currentIndex > 0) set({ currentIndex: currentIndex - 1, isPlaying: true });
   },
+
+  addToQueue: (episode) =>
+    set((s) => {
+      if (s.episodeList.some((e) => e.id === episode.id)) return s;
+      return { episodeList: [...s.episodeList, episode] };
+    }),
 
   toggleLoop: () => set((s) => ({ isLooping: !s.isLooping })),
   toggleShuffle: () => set((s) => ({ isShuffling: !s.isShuffling })),

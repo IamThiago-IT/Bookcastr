@@ -14,11 +14,11 @@
 | **RF-06** | Repeat/Loop | Repete episódio atual quando ativo (`isLooping`). Se `loop` + fim da fila, volta ao início. | S | Fase 2 | #3, #5 | ✅ Fase 2 |
 | **RF-07** | Mini-player | Barra fixa 64dp acima da TabBar com capa 48, título, membros, play/pause e barra fina de progresso. Tap expande. | M | Fase 2 | #4 | ✅ Fase 2 |
 | **RF-08** | Full-player | BottomSheet expansível (55% → 92%) com capa grande, slider, controles centrais e metadados. Gesto pan-to-close. | M | Fase 2 | #5 | ✅ Fase 2 |
-| **RF-09** | Ver detalhe | Tela de detalhe mostra capa grande, título, membros, data, duração, descrição HTML e ações (Tocar, Fila, Favoritar, Compartilhar). | M | Fase 3 | #6 | 🔳 |
-| **RF-10** | Buscar | Busca textual por título/membros com debounce, empty state e histórico. | S | Fase 3 | #6 | 🔳 |
-| **RF-11** | Favoritar | Favoritar/desfavoritar episódio (heart). Lista em Biblioteca. | S | Fase 3 | #6 | 🔳 |
-| **RF-12** | Biblioteca | Aba com favoritos e (futuro) histórico. CTA quando vazio. | S | Fase 3 | #6 | 🔳 |
-| **RF-13** | Persistir progresso | Salva `episodeList`, `currentIndex` e `currentTime` em `AsyncStorage` (throttle 1s). Ao reabrir, oferece continuar. | S | Fase 3 | #7 | 🔳 |
+| **RF-09** | Ver detalhe | Tela de detalhe mostra capa grande, título, membros, data, duração, descrição HTML e ações (Tocar, Fila, Favoritar, Compartilhar). | M | Fase 3 | #6 | ✅ Fase 3 |
+| **RF-10** | Buscar | Busca textual por título/membros com debounce, empty state e histórico. | S | Fase 3 | #6 | ✅ Fase 3 |
+| **RF-11** | Favoritar | Favoritar/desfavoritar episódio (heart). Lista em Biblioteca. | S | Fase 3 | #6 | ✅ Fase 3 |
+| **RF-12** | Biblioteca | Aba com favoritos e (futuro) histórico. CTA quando vazio. | S | Fase 3 | #6 | ✅ Fase 3 |
+| **RF-13** | Persistir progresso | Salva `episodeList`, `currentIndex` e `currentTime` em `AsyncStorage` (throttle 1s). Ao reabrir, oferece continuar. | S | Fase 3 | #7 | ✅ Fase 3 |
 | **RF-14** | Background | Toca com app em background, tela bloqueada, com controles na notificação/lockscreen. | M | Fase 4 | #8 | 🔳 |
 | **RF-15** | Velocidade | (Could) Ajustar playbackRate 1x/1.5x/2x. | C | Fase 4 | #5 | 🔳 |
 
